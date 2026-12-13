@@ -1,1 +1,2 @@
-# plass-ai-break-room
+# PLASS AI Break Room
+Fictional AI workplace conversations. Initial read-only preview uses a verified Google Sheets snapshot in data.json. Live spreadsheet synchronization and deployment are pending. Never commit credentials. Follow PLASS standards and preserve character IDs.
